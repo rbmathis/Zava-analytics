@@ -1,2 +1,5 @@
 # Zava-analytics
-[FlowLens Demo] Marketing analytics dashboard — Team: Analytics, Group: Marketing Tech
+
+Marketing analytics dashboard
+
+Update 1 by James Chen
